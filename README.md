@@ -1,8 +1,8 @@
 Hi, I’m Mahmoud Hamed 👋
 
-AI & Robotics Enthusiast | Python Learner
+AI & Robotics Enthusiast | Artificial Intelligence Student
 
-I’m an Artificial Intelligence student passionate about programming, robotics, and intelligent systems.
+I’m an Artificial Intelligence student passionate about programming, robotics, and intelligent systems. I enjoy building practical projects and developing my technical skills.
 
 🚀 My Interests
 
@@ -12,7 +12,7 @@ I’m an Artificial Intelligence student passionate about programming, robotics,
 * Arduino & Robotics
 * Embedded Systems
 
-🛠️ Technologies I’m Learning
+🛠️ Technologies & Tools
 
 * Python
 * C++
@@ -21,15 +21,12 @@ I’m an Artificial Intelligence student passionate about programming, robotics,
 
 🔬 My Projects
 
-Completed / Built Projects
+Completed Projects
 
-* Smart Parking System using Arduino
+* Smart Parking System
 * Traffic Light Control System
-* Ultrasonic Distance Measurement
-
-In Progress 🚧
-
-* Line Following Robot Car using Arduino
+* Ultrasonic Distance Measurement System
+* Line Following Robot Car
 
 🎯 My Goal
 
@@ -42,15 +39,3 @@ To become an AI and Machine Learning Engineer and build intelligent solutions th
 ⸻
 
 Always learning, building, and improving.
-
-<!--
-**mahmoud-hamed-ai/mahmoud-hamed-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach 
